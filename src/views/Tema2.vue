@@ -58,8 +58,8 @@
       p(data-aos="fade-left") Además del marco normativo nacional, el uso responsable de la IA financiera se orienta mediante referentes internacionales y controles internos:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -92,8 +92,8 @@
       p(data-aos="fade-right") Para comprender su aplicación en procesos apoyados por IA, sus elementos se organizan en cuatro componentes relacionados:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             //- Slide 1
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
@@ -248,8 +248,8 @@
           p.mb-0 La protección de la información financiera parte de principios y derechos que delimitan su tratamiento en entornos tecnológicos:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -365,30 +365,30 @@
           h2 2.5 Acceso, seguridad y confidencialidad de la información
       p(data-aos="fade-left") La información financiera requiere controles que regulen su consulta, protección y utilización durante los procesos apoyados por inteligencia artificial.
       p(data-aos="fade-right") Para diferenciar las condiciones que orientan su tratamiento responsable, se presentan tres conceptos fundamentales:
-        //- Inicio Tarjetas
-        .row.justify-content-center(data-aos="fade-right")
-          .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
-            .tarjeta.p-0.rounded-5.h-100.bg-color-4.overflow-hidden
-              figure.mb-0
-                img(src='@/assets/curso/temas/t2/tarjeta07_1.png').w-100
-              .p-4
-                h4.card-title.text-center.mb-4 Acceso
-                p.mb-0 Corresponde a la autorización otorgada a una persona, área, sistema o herramienta para consultar, utilizar, modificar, descargar o compartir información. Debe limitarse según la función y la necesidad del proceso (Ley 1581, 2012).
-          .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
-            .tarjeta.p-0.rounded-5.h-100.bg-color-4.overflow-hidden
-              figure.mb-0
-                img(src='@/assets/curso/temas/t2/tarjeta07_2.png').w-100
-              .p-4
-                h4.card-title.text-center.mb-4 Seguridad
-                p.mb-0 Comprende medidas administrativas, técnicas y tecnológicas para prevenir pérdida, alteración, divulgación, destrucción o consulta no autorizada. Incluye permisos, plataformas institucionales, control de versiones y trazabilidad (MinTIC, 2025).
-          .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
-            .tarjeta.p-0.rounded-5.h-100.bg-color-4.overflow-hidden
-              figure.mb-0
-                img(src='@/assets/curso/temas/t2/tarjeta07_3.png').w-100
-              .p-4
-                h4.card-title.text-center.mb-4 Confidencialidad
-                p.mb-0 Exige que la información sea utilizada únicamente por personas autorizadas y para la finalidad definida. En procesos con IA, requiere controlar los datos cargados, la plataforma empleada y la circulación de los resultados (Superintendencia de Industria y Comercio, 2024).
-        //- Fin Tarjetas
+      //- Inicio Tarjetas
+      .row.justify-content-center(data-aos="fade-right")
+        .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
+          .tarjeta.p-0.rounded-5.h-100.bg-color-4.overflow-hidden
+            figure.mb-0
+              img(src='@/assets/curso/temas/t2/tarjeta07_1.png').w-100
+            .p-4
+              h4.card-title.text-center.mb-4 Acceso
+              p.mb-0 Corresponde a la autorización otorgada a una persona, área, sistema o herramienta para consultar, utilizar, modificar, descargar o compartir información. Debe limitarse según la función y la necesidad del proceso (Ley 1581, 2012).
+        .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
+          .tarjeta.p-0.rounded-5.h-100.bg-color-4.overflow-hidden
+            figure.mb-0
+              img(src='@/assets/curso/temas/t2/tarjeta07_2.png').w-100
+            .p-4
+              h4.card-title.text-center.mb-4 Seguridad
+              p.mb-0 Comprende medidas administrativas, técnicas y tecnológicas para prevenir pérdida, alteración, divulgación, destrucción o consulta no autorizada. Incluye permisos, plataformas institucionales, control de versiones y trazabilidad (MinTIC, 2025).
+        .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
+          .tarjeta.p-0.rounded-5.h-100.bg-color-4.overflow-hidden
+            figure.mb-0
+              img(src='@/assets/curso/temas/t2/tarjeta07_3.png').w-100
+            .p-4
+              h4.card-title.text-center.mb-4 Confidencialidad
+              p.mb-0 Exige que la información sea utilizada únicamente por personas autorizadas y para la finalidad definida. En procesos con IA, requiere controlar los datos cargados, la plataforma empleada y la circulación de los resultados (Superintendencia de Industria y Comercio, 2024).
+      //- Fin Tarjetas
       p(data-aos="fade-left") La aplicación conjunta del acceso, la seguridad y la confidencialidad comprende los siguientes controles durante el tratamiento de la información:
       .row.bg-fondo-2(data-aos="fade-right")
         .col-12
@@ -497,6 +497,7 @@
           p Estos controles se integran en una situación financiera que requiere limitar los datos y comprobar los resultados generados:
           p Para identificar pagos duplicados, una organización entrega a una herramienta autorizada códigos de proveedor, números de factura, fechas y valores. No incorpora cuentas bancarias, direcciones ni datos de contacto porque no son necesarios. Las alertas generadas se contrastan con facturas y extractos antes de registrarse o compartirse.
       p(data-aos="fade-left") El acceso, la seguridad y la confidencialidad permiten utilizar información financiera con responsabilidad, limitar riesgos y mantener el control humano sobre los resultados de la IA.
+
 </template>
 
 <script>

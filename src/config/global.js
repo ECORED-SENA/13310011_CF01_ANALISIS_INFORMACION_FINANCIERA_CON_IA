@@ -441,7 +441,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06  <br> Responsable Ecosistema Virtual de Recursos Educativos Digitales  ',
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -480,7 +480,7 @@ export default {
         },
         {
           nombre: 'Alejandro Delgado Acosta ',
-          cargo: 'Intérprete lenguaje de señas  ',
+          cargo: 'Intérprete lenguaje de señas',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },

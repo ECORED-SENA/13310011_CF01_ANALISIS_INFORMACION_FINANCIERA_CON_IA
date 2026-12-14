@@ -500,7 +500,7 @@
                   td Posibilidad de repetir o auditar el análisis.
                 tr
                   td.text-center 10
-                  td Actualizar banco de <i>prompts</i>
+                  td Actualizar banco de <i>prompts</i>.
                   td Incorporar el <i>prompt</i> corregido para análisis futuros.
                   td Mejora continua en el uso de IA financiera.
       //- Fin Tabla 14

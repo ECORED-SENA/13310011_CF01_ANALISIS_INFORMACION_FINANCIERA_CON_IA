@@ -10,8 +10,8 @@
       p(data-aos="fade-right") Como apertura del capítulo, se presenta un panorama general sobre el apoyo de la tecnología y la inteligencia artificial en el tratamiento de la información financiera:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure

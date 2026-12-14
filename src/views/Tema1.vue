@@ -111,8 +111,8 @@
           p.mb-0 Para diferenciar las operaciones confirmadas de aquellas que todavía requieren verificación, se presentan diversas situaciones contables y sus respectivos soportes:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -125,10 +125,10 @@
                     span <b>¿Constituye un hecho económico?</b> Sí.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> Genera un ingreso y una posible cuenta por cobrar.
+                    span <b>Razón:</b> genera un ingreso y una posible cuenta por cobrar.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Factura electrónica o comprobante de venta.
+                    span <b>Soporte:</b> factura electrónica o comprobante de venta.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -141,10 +141,10 @@
                     span <b>¿Constituye un hecho económico?</b> No necesariamente.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> Todavía no confirma una venta ni genera una obligación.
+                    span <b>Razón:</b> todavía no confirma una venta ni genera una obligación.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Cotización o propuesta comercial.
+                    span <b>Soporte:</b> cotización o propuesta comercial.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -157,10 +157,10 @@
                     span <b>¿Constituye un hecho económico?</b> Sí.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> Disminuye los recursos y permite reconocer un gasto.
+                    span <b>Razón:</b> disminuye los recursos y permite reconocer un gasto.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Recibo y comprobante de pago.
+                    span <b>Soporte:</b> recibo y comprobante de pago.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -173,10 +173,10 @@
                     span <b>¿Constituye un hecho económico?</b> No necesariamente.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> No existe desembolso ni obligación financiera formal.
+                    span <b>Razón:</b> no existe desembolso ni obligación financiera formal.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Comunicación o solicitud.
+                    span <b>Soporte:</b> comunicación o solicitud.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -189,10 +189,10 @@
                     span <b>¿Constituye un hecho económico?</b> Sí.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> Aumenta el efectivo y genera una obligación financiera.
+                    span <b>Razón:</b> aumenta el efectivo y genera una obligación financiera.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Extracto, contrato o comprobante bancario.
+                    span <b>Soporte:</b> extracto, contrato o comprobante bancario.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -205,10 +205,10 @@
                     span <b>¿Constituye un hecho económico?</b> Sí.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> Se recibe un bien y se genera una cuenta por pagar.
+                    span <b>Razón:</b> se recibe un bien y se genera una cuenta por pagar.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Factura del proveedor.
+                    span <b>Soporte:</b> factura del proveedor.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -221,10 +221,10 @@
                     span <b>¿Constituye un hecho económico?</b> Depende.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> Se debe confirmar la existencia de una obligación, entrega o factura.
+                    span <b>Razón:</b> se debe confirmar la existencia de una obligación, entrega o factura.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Orden de compra, contrato o factura.
+                    span <b>Soporte:</b> orden de compra, contrato o factura.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -237,10 +237,10 @@
                     span <b>¿Constituye un hecho económico?</b> Sí.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Razón:</b> Reconoce una salida de dinero y el cumplimiento de una obligación laboral.
+                    span <b>Razón:</b> reconoce una salida de dinero y el cumplimiento de una obligación laboral.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Soporte:</b> Comprobante de nómina y pago.
+                    span <b>Soporte:</b> comprobante de nómina y pago.
       //- Fin Slideshow
       p(data-aos="fade-left") Reconocer la ocurrencia del hecho económico evita registrar operaciones no confirmadas u omitir eventos que afectan la información financiera. Además, mejora la calidad de los datos procesados mediante IA.
       .row.bg-fondo-2(data-aos="fade-right")
@@ -325,21 +325,21 @@
           .col-lg-9
             AcordionA.mb-5(tipo="a" clase-tarjeta="tarjeta acordeonA")
               .row(titulo="Necesidad del análisis")
-                p.mb-2 #[b Pregunta orientadora:] ¿Para qué se utilizarán los datos?
-                p.mb-2 #[b Ejemplo:] Revisar cuentas por pagar o extraer los gastos del mes.
-                p.mb-0 #[b Recomendación:] Delimitar el objetivo antes de cargar la información.
+                p.mb-2 #[b Pregunta orientadora:] ¿para qué se utilizarán los datos?
+                p.mb-2 #[b Ejemplo:] revisar cuentas por pagar o extraer los gastos del mes.
+                p.mb-0 #[b Recomendación:] delimitar el objetivo antes de cargar la información.
               .row(titulo="Tipo de documento")
-                p.mb-2 #[b Pregunta orientadora:] ¿Qué soportes requiere el análisis?
-                p.mb-2 #[b Ejemplo:] Facturas, extractos, recibos, contratos o reportes.
-                p.mb-0 #[b Recomendación:] Seleccionar únicamente documentos relacionados con la consulta.
+                p.mb-2 #[b Pregunta orientadora:] ¿qué soportes requiere el análisis?
+                p.mb-2 #[b Ejemplo:] facturas, extractos, recibos, contratos o reportes.
+                p.mb-0 #[b Recomendación:] seleccionar únicamente documentos relacionados con la consulta.
               .row(titulo="Datos relevantes")
-                p.mb-2 #[b Pregunta orientadora:] ¿Qué información debe extraerse?
-                p.mb-2 #[b Ejemplo:] Fecha, valor, tercero, concepto, impuesto y vencimiento.
-                p.mb-0 #[b Recomendación:] Definir los campos necesarios antes de iniciar el análisis.
+                p.mb-2 #[b Pregunta orientadora:] ¿qué información debe extraerse?
+                p.mb-2 #[b Ejemplo:] fecha, valor, tercero, concepto, impuesto y vencimiento.
+                p.mb-0 #[b Recomendación:] definir los campos necesarios antes de iniciar el análisis.
               .row(titulo="Calidad del archivo")
-                p.mb-2 #[b Pregunta orientadora:] ¿El documento está completo y puede procesarse correctamente?
-                p.mb-2 #[b Ejemplo:] Factura digitalizada con todos sus datos.
-                p.mb-0 #[b Recomendación:] Excluir archivos borrosos, incompletos o duplicados.
+                p.mb-2 #[b Pregunta orientadora:] ¿el documento está completo y puede procesarse correctamente?
+                p.mb-2 #[b Ejemplo:] factura digitalizada con todos sus datos.
+                p.mb-0 #[b Recomendación:] excluir archivos borrosos, incompletos o duplicados.
       //- Fin Accordion 1
       //- Inicio Accordion 2
       .bg--img_03.mt-5
@@ -347,21 +347,21 @@
           .col-lg-9.order-2.order-lg-1
             AcordionA.mb-5(tipo="a" clase-tarjeta="tarjeta acordeonA")
               .row(titulo="Formato")
-                p.mb-2 #[b Pregunta orientadora:] ¿El archivo tiene un formato compatible?
+                p.mb-2 #[b Pregunta orientadora:] ¿el archivo tiene un formato compatible?
                 p.mb-2 #[b Ejemplo:] PDF, Excel, CSV, imagen o texto.
-                p.mb-0 #[b Recomendación:] Estandarizar los formatos cuando sea posible.
+                p.mb-0 #[b Recomendación:] estandarizar los formatos cuando sea posible.
               .row(titulo="Seguridad")
-                p.mb-2 #[b Pregunta orientadora:] ¿Contiene datos personales o sensibles?
-                p.mb-2 #[b Ejemplo:] Identificaciones, cuentas bancarias o información de clientes.
-                p.mb-0 #[b Recomendación:] Proteger, eliminar o anonimizar los datos que no sean necesarios.
+                p.mb-2 #[b Pregunta orientadora:] ¿contiene datos personales o sensibles?
+                p.mb-2 #[b Ejemplo:] identificaciones, cuentas bancarias o información de clientes.
+                p.mb-0 #[b Recomendación:] proteger, eliminar o anonimizar los datos que no sean necesarios.
               .row(titulo="Organización")
-                p.mb-2 #[b Pregunta orientadora:] ¿Los archivos están clasificados?
-                p.mb-2 #[b Ejemplo:] Carpetas de ventas, compras, bancos o nómina.
-                p.mb-0 #[b Recomendación:] Nombrar y organizar los archivos por fecha, proceso y concepto.
+                p.mb-2 #[b Pregunta orientadora:] ¿los archivos están clasificados?
+                p.mb-2 #[b Ejemplo:] carpetas de ventas, compras, bancos o nómina.
+                p.mb-0 #[b Recomendación:] nombrar y organizar los archivos por fecha, proceso y concepto.
               .row(titulo="Verificación")
-                p.mb-2 #[b Pregunta orientadora:] ¿La información coincide con el soporte?
-                p.mb-2 #[b Ejemplo:] Valor de la factura comparado con el registro interno.
-                p.mb-0 #[b Recomendación:] Validar los datos antes y después de procesarlos mediante IA.
+                p.mb-2 #[b Pregunta orientadora:] ¿la información coincide con el soporte?
+                p.mb-2 #[b Ejemplo:] valor de la factura comparado con el registro interno.
+                p.mb-0 #[b Recomendación:] validar los datos antes y después de procesarlos mediante IA.
           .col-lg-3.order-1.order-lg-2.mb-5.mb-lg-0
             figure(data-aos="zoom-in")
               img(src="@/assets/curso/temas/t1/img3.png", alt="").img400.m-auto
@@ -375,8 +375,8 @@
       p(data-aos="fade-left") La IA puede apoyar la obtención, organización e interpretación preliminar de grandes volúmenes de información financiera. Para delimitar su participación, se presentan sus principales alcances y precauciones:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -386,10 +386,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Extraer fechas, valores, terceros, conceptos y vencimientos.
+                    span <b>Alcance:</b> extraer fechas, valores, terceros, conceptos y vencimientos.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> Puede omitir datos si el archivo está incompleto, mezclado o mal digitalizado.
+                    span <b>Precaución:</b> puede omitir datos si el archivo está incompleto, mezclado o mal digitalizado.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -399,10 +399,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Agrupar ingresos, gastos, costos, cuentas por pagar o cuentas por cobrar.
+                    span <b>Alcance:</b> agrupar ingresos, gastos, costos, cuentas por pagar o cuentas por cobrar.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> La clasificación debe validarse con criterios contables y normativos.
+                    span <b>Precaución:</b> la clasificación debe validarse con criterios contables y normativos.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -412,10 +412,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Sintetizar resultados, variaciones y comportamientos financieros.
+                    span <b>Alcance:</b> sintetizar resultados, variaciones y comportamientos financieros.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> No reemplaza el análisis profesional ni la validación documental.
+                    span <b>Precaución:</b> no reemplaza el análisis profesional ni la validación documental.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -425,10 +425,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Reconocer relaciones y comportamientos repetidos en pagos, ingresos, gastos o saldos.
+                    span <b>Alcance:</b> reconocer relaciones y comportamientos repetidos en pagos, ingresos, gastos o saldos.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> El patrón identificado no siempre permite determinar la causa del resultado.
+                    span <b>Precaución:</b> el patrón identificado no siempre permite determinar la causa del resultado.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -438,10 +438,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Señalar posibles duplicados, valores atípicos, datos faltantes o movimientos inusuales.
+                    span <b>Alcance:</b> señalar posibles duplicados, valores atípicos, datos faltantes o movimientos inusuales.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> Cada alerta debe comprobarse mediante soportes y revisiones cruzadas.
+                    span <b>Precaución:</b> cada alerta debe comprobarse mediante soportes y revisiones cruzadas.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -451,10 +451,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Comparar registros contables con extractos o reportes bancarios.
+                    span <b>Alcance:</b> comparar registros contables con extractos o reportes bancarios.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> Las diferencias deben verificarse antes de realizar ajustes.
+                    span <b>Precaución:</b> las diferencias deben verificarse antes de realizar ajustes.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -464,10 +464,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Formular observaciones sobre inconsistencias, riesgos o datos relevantes.
+                    span <b>Alcance:</b> formular observaciones sobre inconsistencias, riesgos o datos relevantes.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> Los hallazgos deben validarse con normativa, procedimientos y evidencia.
+                    span <b>Precaución:</b> los hallazgos deben validarse con normativa, procedimientos y evidencia.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -477,10 +477,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Proponer revisiones, confirmaciones o solicitudes de información adicional.
+                    span <b>Alcance:</b> proponer revisiones, confirmaciones o solicitudes de información adicional.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> La decisión final corresponde a la persona responsable del proceso.
+                    span <b>Precaución:</b> la decisión final corresponde a la persona responsable del proceso.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -490,10 +490,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Sintetizar condiciones generales de contratos, facturas o reportes.
+                    span <b>Alcance:</b> sintetizar condiciones generales de contratos, facturas o reportes.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> No reemplaza la revisión técnica del documento completo.
+                    span <b>Precaución:</b> no reemplaza la revisión técnica del documento completo.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -503,10 +503,10 @@
                 ul.lista-ul.color-vinotinto-custom.mb-0
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Alcance:</b> Ordenar información por fechas, terceros, valores, conceptos o categorías.
+                    span <b>Alcance:</b> ordenar información por fechas, terceros, valores, conceptos o categorías.
                   li.d-flex
                     .fas.fa-check-circle.me-3
-                    span <b>Precaución:</b> El resultado depende de la calidad, seguridad y pertinencia de los datos.
+                    span <b>Precaución:</b> el resultado depende de la calidad, seguridad y pertinencia de los datos.
       //- Fin Slideshow
       p(data-aos="fade-left") La IA funciona mejor cuando la necesidad está delimitada y los datos están completos, organizados y protegidos. La información sensible debe tratarse mediante controles de seguridad y confidencialidad.
       p(data-aos="fade-right") Comprender el alcance de la IA permite utilizarla como apoyo para organizar información, generar alertas y orientar revisiones, sin sustituir la validación documental ni el criterio profesional.

@@ -20,8 +20,8 @@
             p.fw-bold(data-aos="fade-left") En el uso de inteligencia artificial aplicada a información financiera, deben considerarse diferentes situaciones que pueden generar implicaciones éticas o legales:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -123,8 +123,8 @@
             p(data-aos="fade-left") Estos principios permiten mantener control sobre la forma en que se utiliza la inteligencia artificial y sobre los efectos de sus resultados:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -473,4 +473,3 @@ export default {
 </script>
 
 <style lang="sass"></style>
-
